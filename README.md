@@ -2,7 +2,7 @@
 
 ## About the Author
 
-**Author:** Sanjeev Kushal Pendekanti 
+**Author:** Sanjeev Kushal Pendekanti
 
 **LinkedIn:** [linkedin.com/in/kushalpendekanti](https://www.linkedin.com/in/kushalpendekanti/)
 
