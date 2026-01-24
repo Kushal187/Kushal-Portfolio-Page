@@ -1,0 +1,15 @@
+{
+  "name": "kp-portfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "globals": "^15.0.0",
+    "prettier": "^3.0.3"
+  },
+  "scripts": {
+    "format": "prettier . --write",
+    "lint": "eslint ."
+  }
+}
