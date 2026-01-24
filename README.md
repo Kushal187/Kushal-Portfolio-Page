@@ -1,11 +1,26 @@
 # Portfolio Website - Kushal Pendekanti
 
-**Author:** Sanjeev Kushal Pendekanti  
+## About the Author
+
+**Author:** Sanjeev Kushal Pendekanti 
+
+**LinkedIn:** [linkedin.com/in/kushalpendekanti](https://www.linkedin.com/in/kushalpendekanti/)
+
+## Course Details
+
 **Course:** [CS 5610 Web Development](https://johnguerra.co/classes/webDevelopment_online_spring_2026/)
+
+**Professor:** [John Alexis Guerra Gomez](https://johnguerra.co/)
+
+**Semester:** Spring 2026
 
 ## Portfolio Link
 
 [View Here](https://kushal187.github.io/Kushal-Portfolio-Page/)
+
+## Demo Video Link
+
+[View Demo](https://drive.google.com/file/d/1qXUy-0lyHh8sSuWIDlW_3uw7XHYJSoCp/view?usp=sharing)
 
 ## Project Objective
 
