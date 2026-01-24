@@ -76,24 +76,5 @@ export const PROJECTS = [
     link: "https://github.com/Kushal187/DomestiGoV1",
     image: "./images/projects/domestigo.png",
   },
-  {
-    name: "BorderlessBuy",
-    stack: "React • Node.js • MongoDB • Razorpay",
-    bullets: [
-      "Marketplace connecting consumers with travelers for international goods delivery.",
-      "Pricing + fees calculation, transaction management, ratings for trust and safety.",
-    ],
-    link: "https://github.com/Kushal187/BorderlessBuy",
-    image: "./images/projects/borderlessbuy.png",
-  },
-  {
-    name: "CardBuddy",
-    stack: "Android • Java • Firebase",
-    bullets: [
-      "Credit card tracker with location-based recommendations to maximize rewards.",
-      "Insights + reminders designed for daily usability and smarter spending.",
-    ],
-    link: "https://github.com/Kushal187/CardBuddy",
-    image: "./images/projects/cardbuddy.png",
-  },
+ 
 ];
