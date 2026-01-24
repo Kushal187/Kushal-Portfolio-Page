@@ -6,14 +6,13 @@
   min-height: 100vh;
   background-color: #0b1020;
   background-image: radial-gradient(
-    circle at 15% 0%, 
-    rgba(59, 130, 246, 0.15), 
+    circle at 15% 0%,
+    rgba(59, 130, 246, 0.15),
     transparent 50%
   );
   color: #e8eefc;
   background-attachment: fixed;
 }
-
 
 .text-subtle {
   color: rgba(232, 238, 252, 0.7);
@@ -42,9 +41,7 @@
 
 .main-header {
   border-bottom: 1px solid rgba(232, 238, 252, 0.1);
- 
 }
-
 
 .project-card,
 .stats-card,
@@ -64,7 +61,7 @@
 }
 
 .profile-frame {
-  max-width: 420px;
+  max-width: 450px;
   margin: 0 auto;
   padding: 12px;
   background: rgba(15, 23, 48, 0.6);
@@ -78,7 +75,6 @@
   display: block;
   border-radius: 14px;
 }
-
 
 .btn-accent {
   background: rgba(59, 130, 246, 0.15);
@@ -107,7 +103,6 @@
   transform: translateY(-2px);
 }
 
-
 .skill-tag {
   display: inline-flex;
   align-items: center;
@@ -119,9 +114,8 @@
   border-radius: 50px;
 }
 
-
 .accent-border {
-  border-color: rgba(59, 130, 246, 0.4) ;
+  border-color: rgba(59, 130, 246, 0.4);
 }
 
 .slide-img {

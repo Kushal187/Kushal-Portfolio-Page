@@ -2,7 +2,7 @@
 import { qs, safeWriteClipboard, wrapIndex } from "./utils.js";
 
 const buildTags = (tags = []) =>
-    tags.map((t) => `<span class="skill-tag">${t}</span>`).join("");
+  tags.map((t) => `<span class="skill-tag">${t}</span>`).join("");
 
 const slideHtml = (paper) => `
   <div class="d-flex flex-column gap-2">
@@ -28,79 +28,78 @@ const slideHtml = (paper) => `
 `;
 
 export const initPaperCarousel = ({ root, papers }) => {
-    const viewport = qs(".paper-display-area", root);
-    const btnPrev = qs('[data-action="prev"]', root);
-    const btnNext = qs('[data-action="next"]', root);
-    const btnCopy = qs('[data-action="copy"]', root);
-    const toggleAutoplay = qs('[data-action="autoplay"]', root);
-    const statusEl = qs('[data-role="status"]', root);
+  const viewport = qs(".paper-display-area", root);
+  const btnPrev = qs('[data-action="prev"]', root);
+  const btnNext = qs('[data-action="next"]', root);
+  const btnCopy = qs('[data-action="copy"]', root);
+  const toggleAutoplay = qs('[data-action="autoplay"]', root);
+  const statusEl = qs('[data-role="status"]', root);
 
-    if (!viewport || !btnPrev || !btnNext || !btnCopy) return;
-    if (!Array.isArray(papers) || papers.length === 0) return;
+  if (!viewport || !btnPrev || !btnNext || !btnCopy) return;
+  if (!Array.isArray(papers) || papers.length === 0) return;
 
-    let index = 0;
-    let timerId = null;
+  let index = 0;
+  let timerId = null;
 
-    const setStatus = (msg) => {
-        if (statusEl) statusEl.textContent = msg;
-    };
+  const setStatus = (msg) => {
+    if (statusEl) statusEl.textContent = msg;
+  };
 
-    const render = () => {
-        const paper = papers[index];
-        viewport.innerHTML = slideHtml(paper);
-        setStatus(`Paper ${index + 1} of ${papers.length}`);
-    };
+  const render = () => {
+    const paper = papers[index];
+    viewport.innerHTML = slideHtml(paper);
+    setStatus(`Paper ${index + 1} of ${papers.length}`);
+  };
 
-    const next = () => {
-        index = wrapIndex(index + 1, papers.length);
-        render();
-    };
+  const next = () => {
+    index = wrapIndex(index + 1, papers.length);
+    render();
+  };
 
-    const prev = () => {
-        index = wrapIndex(index - 1, papers.length);
-        render();
-    };
+  const prev = () => {
+    index = wrapIndex(index - 1, papers.length);
+    render();
+  };
 
-    const stop = () => {
-        if (timerId) {
-            clearInterval(timerId);
-            timerId = null;
-        }
-    };
+  const stop = () => {
+    if (timerId) {
+      clearInterval(timerId);
+      timerId = null;
+    }
+  };
 
-    const start = () => {
-        stop();
-        timerId = setInterval(next, 4500);
-    };
+  const start = () => {
+    stop();
+    timerId = setInterval(next, 4500);
+  };
 
-    btnNext.addEventListener("click", next);
-    btnPrev.addEventListener("click", prev);
+  btnNext.addEventListener("click", next);
+  btnPrev.addEventListener("click", prev);
 
-    btnCopy.addEventListener("click", async () => {
+  btnCopy.addEventListener("click", async () => {
     const p = papers[index];
     const citation = p.apa || `${p.shortName}. ${p.link}`;
 
     const result = await safeWriteClipboard(citation);
     if (result.ok === true) setStatus("Copied APA citation to clipboard.");
     else setStatus("Copy failed. Please copy from the paper link manually.");
+  });
+
+  if (toggleAutoplay) {
+    toggleAutoplay.addEventListener("change", (e) => {
+      const on = e.target.checked === true;
+      if (on) start();
+      else stop();
     });
+  }
 
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") prev();
+    if (e.key === "ArrowRight") next();
+  });
 
-    if (toggleAutoplay) {
-        toggleAutoplay.addEventListener("change", (e) => {
-            const on = e.target.checked === true;
-            if (on) start();
-            else stop();
-        });
-    }
-
-    window.addEventListener("keydown", (e) => {
-        if (e.key === "ArrowLeft") prev();
-        if (e.key === "ArrowRight") next();
-    });
-
-    render();
-    if (toggleAutoplay && toggleAutoplay.checked) {
+  render();
+  if (toggleAutoplay && toggleAutoplay.checked) {
     start();
-    }
+  }
 };

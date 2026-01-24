@@ -11,9 +11,9 @@ const initResearchCarousel = () => {
 
 // Javascript addition to set dynamic greeting based on time of day (Own implementation)
 const initGreeting = () => {
-  const greetingElement = document.querySelector(".dynamic-greeting");
-  
-  if (!greetingElement) return;
+  const greetingTag = document.querySelector(".dynamic-greeting");
+
+  if (!greetingTag) return;
 
   const currentHour = new Date().getHours();
   let greetingText = "Hello";
@@ -26,7 +26,7 @@ const initGreeting = () => {
     greetingText = "Good Evening";
   }
 
-  greetingElement.textContent = greetingText;
+  greetingTag.textContent = greetingText;
 };
 
 initGreeting();
