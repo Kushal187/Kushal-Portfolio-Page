@@ -55,26 +55,3 @@ export const PAPERS = [
   },
 ];
 
-export const PROJECTS = [
-  {
-    name: "LegalDhara",
-    stack: "React • MongoDB • Node.js • Spring Boot • Python",
-    bullets: [
-      "Full-stack legal case management with ML-based prioritization and secure REST APIs.",
-      "Patent application approved/published for prioritization algorithm + workflow design.",
-    ],
-    link: "https://github.com/Kushal187/LegalDhara_SIH/tree/main",
-    image: "./images/projects/legaldhara.png",
-  },
-  {
-    name: "Domestigo",
-    stack: "Android • Swift • Firebase • Maps",
-    bullets: [
-      "Cross-platform booking flows with realtime status updates and in-app messaging.",
-      "Firebase Auth + Realtime Database + Maps for location-based matching.",
-    ],
-    link: "https://github.com/Kushal187/DomestiGoV1",
-    image: "./images/projects/domestigo.png",
-  },
- 
-];
