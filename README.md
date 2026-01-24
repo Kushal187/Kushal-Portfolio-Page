@@ -14,13 +14,13 @@
 
 **Semester:** Spring 2026
 
-## Portfolio Link
+## Links
 
-[View Here](https://kushal187.github.io/Kushal-Portfolio-Page/)
+[View Portfolio](https://kushal187.github.io/Kushal-Portfolio-Page/)
 
-## Demo Video Link
+[View Demo Video](https://drive.google.com/file/d/1VNj10yQ6OEnpaZzfaWFtUzmEf4-R1SHc/view?usp=sharing)
 
-[View Demo](https://drive.google.com/file/d/1VNj10yQ6OEnpaZzfaWFtUzmEf4-R1SHc/view?usp=sharing)
+[View Design Document](https://drive.google.com/file/d/1-mWOrPuYcBz5iJajQfX9OK9j4fK1q4Yd/view?usp=sharing)
 
 ## Project Objective
 
