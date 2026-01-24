@@ -1,4 +1,3 @@
-// src/js/utils.js
 export const qs = (selector, root = document) => root.querySelector(selector);
 
 export const wrapIndex = (index, length) => {

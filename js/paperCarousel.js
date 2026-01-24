@@ -1,4 +1,3 @@
-// src/js/paperCarousel.js
 import { qs, safeWriteClipboard, wrapIndex } from "./utils.js";
 
 const buildTags = (tags = []) =>
