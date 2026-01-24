@@ -1,4 +1,3 @@
-// src/js/data.js
 // js/data.js
 export const PAPERS = [
   {

@@ -20,7 +20,7 @@
 
 ## Demo Video Link
 
-[View Demo](https://drive.google.com/file/d/1qXUy-0lyHh8sSuWIDlW_3uw7XHYJSoCp/view?usp=sharing)
+[View Demo](https://drive.google.com/file/d/1VNj10yQ6OEnpaZzfaWFtUzmEf4-R1SHc/view?usp=sharing)
 
 ## Project Objective
 
