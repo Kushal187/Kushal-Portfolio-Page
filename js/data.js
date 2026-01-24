@@ -25,7 +25,7 @@ export const PAPERS = [
     title:
       "Deep learning model for diagnosing polycystic ovary syndrome using a comprehensive dataset from Kerala hospitals",
     citations: 7,
-    link: "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=20888708&AN=179593896&h=YisYpj18EnNezHCmGpXcjdPfJp2mCadTflP0NXuC2vTdhoKsQjmL6LSgDkzv13P%2BwbqETnr7n7xtGgm9LcIG1A%3D%3D&crl=c",
+    link: "https://ijece.iaescore.com/index.php/IJECE/article/view/36503",
     apa: "Rao, D., Dayma, R. R., Pendekanti, S. K., & Acharya, A. K. (2024). Deep learning model for diagnosing polycystic ovary syndrome using a comprehensive dataset from Kerala hospitals. International Journal of Electrical and Computer Engineering, 14(5), 5715–5727. https://doi.org/10.11591/ijece.v14i5.pp5715-5727",
     summary:
       "This paper proposes a deep learning-based diagnostic system for polycystic ovary syndrome (PCOS) using a comprehensive dataset collected from hospitals in Kerala. The model integrates multiple clinical and biochemical features to improve diagnostic reliability beyond rule-based methods. Results demonstrate strong predictive performance and generalizability, underscoring the feasibility of deploying data-driven PCOS screening tools in real-world healthcare environments.",
